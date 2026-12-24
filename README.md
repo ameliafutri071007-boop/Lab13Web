@@ -157,30 +157,30 @@ PHP Manual. https://www.php.net/manual/en/
 ## Daftar Dokumentasi Screenshot
 
 - [ ] **01. Halaman Formulir Registrtasi** 
-    ! [gambar](ss/registrasi.png.png)
+    ![gambar](ss/registrasi.png.png)
 
 - [ ] **02. Halaman Formulir login**
-    ! [gambar](ss/login.png)
+    ![gambar](ss/login.png)
 
 - [ ] **03. Daftar artikel halaman1**
-    ! [gambar](ss/artikel1.png)
-    ! [gambar](ss/artikel2.png)
+    ![gambar](ss/artikel1.png)
+    ![gambar](ss/artikel2.png)
 
 - [ ] **04.Hasil pencarian dengan kata kunci yang cocok, misalnya PHP** 
-    ! [gambar](ss/pencarian.png)
+    ![gambar](ss/pencarian.png)
 
 - [ ] **05. Halaman dashboard setelah login** 
-    ! [gambar](ss/dashboard.png)
+    ![gambar](ss/dashboard.png)
 
 - [ ] **06.Hasil pencarian dengan kata kunci yang tidak tersedia**
-      ! [gambar](ss/gagal.png)
+      ![gambar](ss/gagal.png)
 
 - [ ] **07. png	F12 → Network → lakukan pencarian → tampilkan request AJAX** 
-      ! [gambar](ss/network.png)
+      ![gambar](ss/network.png)
 
 
 - [ ] **08. F12 → Console setelah pengujian** 
-      ! [gambar](ss/console.png)
+      ![gambar](ss/console.png)
 
 - [ ] **09. g	Hasil audit Lighthouse halaman artikel**
       ! [gambar](ss/lighthouse.png)
