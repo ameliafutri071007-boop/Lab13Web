@@ -157,7 +157,7 @@ PHP Manual. https://www.php.net/manual/en/
 ## Daftar Dokumentasi Screenshot
 
 - [ ] **01. Halaman Formulir Registrtasi** 
-    ![gambar](ss/registrasi.png.png)
+    ![gambar](ss/registrasi.png)
 
 - [ ] **02. Halaman Formulir login**
     ![gambar](ss/login.png)
@@ -183,15 +183,15 @@ PHP Manual. https://www.php.net/manual/en/
       ![gambar](ss/console.png)
 
 - [ ] **09. g	Hasil audit Lighthouse halaman artikel**
-      ! [gambar](ss/lighthouse.png)
+      ![gambar](ss/lighthouse.png)
 
 - [ ] **10. Form tambah artikel** 
-    ! [gambar](ss/tambah1.png)
-    ! [gambar](ss/tambah2.png)
+    ![gambar](ss/tambah1.png)
+    ![gambar](ss/tambah2.png)
 
 - [ ] **11. Artikel setelah berhasil diedit**
-     ! [gambar](ss/ubah1.png)
-    ! [gambar](ss/ubah2.png)
+     ![gambar](ss/ubah1.png)
+    ![gambar](ss/ubah2.png)
 
 
 
