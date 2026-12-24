@@ -157,7 +157,7 @@ PHP Manual. https://www.php.net/manual/en/
 ## Daftar Dokumentasi Screenshot
 
 - [ ] **01. Halaman Formulir Registrtasi** 
-    ! [gambar](ss/registrasi.png)
+    ! [gambar](ss/registrasi.png.png)
 
 - [ ] **02. Halaman Formulir login**
     ! [gambar](ss/login.png)
